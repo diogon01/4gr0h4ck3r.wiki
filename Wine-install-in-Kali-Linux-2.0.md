@@ -1,9 +1,11 @@
 Add architecture 32 Byts
 
 `dpkg --add-architecture i386`
+
 Run update command
 
 `apt-get update`
+
 Install Wine
 
 `apt-get install wine`
