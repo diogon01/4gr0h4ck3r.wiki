@@ -13,4 +13,3 @@ Install Wine
 Comamand to use for set configs
 
 `winecfg`
-``
