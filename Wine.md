@@ -9,6 +9,7 @@ Install Wine
 `apt-get install wine`
 `apt-get install winetricks`
 `apt-get install wine32`
+
 Comamand to use for set configs
 
 `winecfg`
